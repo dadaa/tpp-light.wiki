@@ -6,6 +6,7 @@
     * Safari (13.1)
   * Windows 10
     * Firefox (75.0)
+    * Firefox Nightly (77.0a1)
     * Google Chrome (81.0)
 * Mobile
   * iOS (13.4)
