@@ -6,6 +6,7 @@
     * Safari (13.1)
   * Windows 10
     * Firefox (75.0)
+    * Google Chrome (81.0)
 * Mobile
   * iOS (13.4)
     * Safari (13.1)
